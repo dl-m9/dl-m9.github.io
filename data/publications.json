@@ -211,6 +211,25 @@
     ]
   },
   {
+    "title": "V2VCrafter: Consistent Street-View Image Generation Across Vehicles",
+    "authors": "Yihang Tao, Yu Guo, <strong><u>Senkang \"Forest\" Hu</u></strong>, Yanan Ma, Zihan Fang, Sam Kwong, Yuguang Fang",
+    "type": "accepted",
+    "isFirstAuthor": false,
+    "venue": "The AAAI Conference on Artificial Intelligence (AAAI), 2027.",
+    "year": "2026",
+    "categories": ["trustworthiness"],
+    "tags": [
+      {
+        "text": "AAAI'27",
+        "class": "venue-tag"
+      },
+      {
+        "text": "CCF-A",
+        "class": "ccf-tag"
+      }
+    ]
+  },
+  {
     "title": "From Exploration to Exploitation: A Two-Stage Entropy RLVR Approach for Noise-Tolerant MLLM Training",
     "authors": "Donglai Xu, Hongzheng Yang, Yuzhi Zhao, Pingping Zhang, Jinpeng Chen, Wenao Ma, Zhijian Hou, Mengyang Wu, Xiaolei Li, <strong><u>Senkang \"Forest\" Hu</u></strong>, Ziyi Guan, Jason Chun Lok Li, Lai Man Po",
     "type": "accepted",
